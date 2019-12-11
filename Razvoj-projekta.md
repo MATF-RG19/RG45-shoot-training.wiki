@@ -32,3 +32,14 @@
 * Dodao nisan na ekran
 
 ![Mete](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/03-meta_u_prostoru.png)
+
+### Cetvrta nedelje
+
+* Dodato prepoznavanje pogotka
+* Dodata akcija nakon pogodkat
+* Izmenjene boje puske
+* Izmenjene sitnice oko kretanja
+
+Naredne nedelje planiram da dodam drvece na scenu i ruke igraca
+
+![Gadjanje u metu](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/04_akcija_pogodka.gif)
