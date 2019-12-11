@@ -22,3 +22,13 @@
 ![Model puske](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/Screenshot%20from%202019-11-28%2020-26-47.png)
 
 ![Puska na sceni](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/02-dodavanje_puske.png)
+
+### Treca nedelja
+
+* Dodao sam mogucnost kretanja mete po
+* Klikom na taster m meta dobija random poziciju
+* Podesio sam pusku u kordinatni pocetak
+* Napravio estetske izmene
+* Dodao nisan na ekran
+
+![Mete](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/03-meta_u_prostoru.png)
