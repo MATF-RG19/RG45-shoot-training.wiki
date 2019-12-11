@@ -9,3 +9,16 @@
 * Podesene boje okoline
 
 ![Scena](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/01-scena.gif)
+
+### Druga nedelja
+
+* Ukljuceno osvetljenje
+* Napravljeni delovi puske
+* Uradjene sve transformacije nad njima
+* Spojena u celinu
+* Dodata na scenu
+* Dodata i maketa mete
+
+![Model puske](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/Screenshot%20from%202019-11-28%2020-26-47.png)
+
+![Puska na sceni](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/02-dodavanje_puske.png)
