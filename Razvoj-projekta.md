@@ -46,11 +46,11 @@ Naredne nedelje planiram da dodam drvece na scenu i ruke igraca
 
 ### Peta nedelja
 
-*Dodao sam brojac pogodjenih meta
-*Dodao sam brojac metkova
-*Podesio sam poligone koji simuliraju drvece
-*Popravio sam nisan
-*Popravio prepoznavanje pogodka
+* Dodao sam brojac pogodjenih meta
+* Dodao sam brojac metkova
+* Podesio sam poligone koji simuliraju drvece
+* Popravio sam nisan
+* Popravio prepoznavanje pogodka
 
 Naredne nedelje cu ubaciti teksturu za drvece i potencijalno za podlogu (travu)
 
