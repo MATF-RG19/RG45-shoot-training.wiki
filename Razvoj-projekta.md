@@ -58,10 +58,10 @@ Naredne nedelje cu ubaciti teksturu za drvece i potencijalno za podlogu (travu)
 
 ### Sesta Nedelja
 
-*Dodao sam modele ruku
-*Dodao sam teksturu za drvece
-*Dodao sam teksturu za travu
-*Popravio prepoznavanje pogotka
-*Promenio brzinu kretanja strelice
+* Dodao sam modele ruku
+* Dodao sam teksturu za drvece
+* Dodao sam teksturu za travu
+* Popravio prepoznavanje pogotka
+* Promenio brzinu kretanja strelice
 
 ![Teksture](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/06-teksture.gif)
