@@ -64,4 +64,14 @@ Naredne nedelje cu ubaciti teksturu za drvece i potencijalno za podlogu (travu)
 * Popravio prepoznavanje pogotka
 * Promenio brzinu kretanja strelice
 
+Naredne nedelje cu dodati dodatne txture, kao i vreme i kraj igre
+
 ![Teksture](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/06-teksture.gif)
+
+* Dodao sam dodatni mod za teksturu
+* Dodao sam vreme koje tece tokom trajanja partije
+* Dodao sam ispisivanje teksta koje nam pomaze tokom igranja
+* Izmenio podesavanja izgleda nekih elemenata
+* Zavrsio igricu
+
+![kraj](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/07-kraj.gif)
