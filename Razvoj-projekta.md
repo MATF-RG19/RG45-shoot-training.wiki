@@ -68,6 +68,8 @@ Naredne nedelje cu dodati dodatne txture, kao i vreme i kraj igre
 
 ![Teksture](https://github.com/MATF-RG19/RG45-shoot-training/blob/master/Screenshots/06-teksture.gif)
 
+### Sedma Nedelja
+
 * Dodao sam dodatni mod za teksturu
 * Dodao sam vreme koje tece tokom trajanja partije
 * Dodao sam ispisivanje teksta koje nam pomaze tokom igranja
